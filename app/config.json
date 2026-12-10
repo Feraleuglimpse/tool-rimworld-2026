@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolRimworld2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "7fmu-2959"
+}

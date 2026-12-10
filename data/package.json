@@ -1,0 +1,16 @@
+{
+  "build": "j364-a90545",
+  "stack": [
+    "ruby",
+    "php",
+    "typescript",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 166,
+  "rev": "7dpk-eadf"
+}

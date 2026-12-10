@@ -1,0 +1,8 @@
+# j364-a90545
+*.log
+Thumbs.db
+*.luac
+luac.out
+.DS_Store
+vendor/
+# p49e-416e
